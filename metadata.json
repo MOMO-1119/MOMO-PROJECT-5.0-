@@ -1,0 +1,9 @@
+{
+  "name": "Copy of 1211(4.0)Copy of PetCare AI - 萌宠AI问诊",
+  "description": "智能宠物健康问诊平台。上传照片或视频，AI为您分析宠物健康状况，提供解决方案，并匹配相似病例。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
